@@ -44,17 +44,30 @@
   li{margin:.3em 0}
   strong{color:var(--ink)}
 
-  .id-box{background:var(--paper); border-left:4px solid var(--red); padding:20px 24px; margin:1.4em 0}
-  .id-box dl{display:grid; grid-template-columns:auto 1fr; gap:.3em 1em; margin:0; font-size:.94rem}
+  .id-box{background:var(--paper); border-left:4px solid var(--red); padding:24px 28px; margin:1.8em 0}
+  .id-box dl{display:grid; grid-template-columns:auto 1fr; gap:.6em 1.6em; margin:0; font-size:.94rem}
   .id-box dt{color:var(--muted); font-weight:700}
   .id-box dd{margin:0}
+  @media(max-width:480px){
+    .id-box dl{grid-template-columns:1fr; gap:.1em 0}
+    .id-box dt{margin-top:.8em}
+    .id-box dt:first-child{margin-top:0}
+  }
 
-  .note-box{background:var(--blush); border-left:4px solid var(--red); padding:18px 22px; margin:1.4em 0; font-size:.93rem}
-  .warn-box{background:#fff3e0; border-left:4px solid #c9770a; padding:18px 22px; margin:1.4em 0; font-size:.93rem}
+  .note-box{background:var(--blush); border-left:4px solid var(--red); padding:22px 26px; margin:1.8em 0; font-size:.93rem; line-height:1.55}
+  .warn-box{background:#fff3e0; border-left:4px solid #c9770a; padding:22px 26px; margin:1.8em 0; font-size:.93rem; line-height:1.55}
 
-  table{width:100%; border-collapse:collapse; margin:1em 0; font-size:.92rem}
-  th,td{border:2px solid var(--line); padding:10px 12px; text-align:left; vertical-align:top}
+  table{width:100%; border-collapse:collapse; margin:1.4em 0; font-size:.92rem}
+  th,td{border:2px solid var(--line); padding:12px 14px; text-align:left; vertical-align:top}
   th{background:var(--paper); font-weight:800}
+  @media(max-width:600px){
+    table, thead, tbody, th, td, tr{display:block}
+    thead{display:none}
+    tr{border:2px solid var(--line); margin-bottom:1em}
+    td{border:0; border-bottom:1px solid var(--line); padding:10px 14px}
+    td:last-child{border-bottom:0}
+    td::before{content:attr(data-label); display:block; font-weight:800; font-size:.78rem; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); margin-bottom:.3em}
+  }
 
   .rule{height:2px; background:var(--line); border:0; margin:0}
 
@@ -64,6 +77,9 @@
   footer .legal-links{display:flex; flex-direction:column; gap:.3em}
   footer .legal-links a{color:#b8b3b0; text-decoration:none; font-size:.85rem}
   footer .legal-links a:hover{color:#fff}
+  .footer-bottom{margin-top:26px; padding-top:20px; border-top:1px solid rgba(255,255,255,.12); display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px 24px; font-size:.78rem; color:#8a8683}
+  .footer-bottom a{color:#8a8683; text-decoration:none}
+  .footer-bottom a:hover{color:#fff}
 </style>
 </head>
 <body>
@@ -106,12 +122,12 @@
     <table>
       <thead><tr><th>Categorie de date</th><th>Când o colectăm</th></tr></thead>
       <tbody>
-        <tr><td>Nume și prenume</td><td>La programare sau achiziția unui pachet</td></tr>
-        <tr><td>Număr de telefon</td><td>La programare (WhatsApp/telefon)</td></tr>
-        <tr><td>Adresă de e-mail</td><td>La achiziția online a unui pachet, pentru confirmare și factură</td></tr>
-        <tr><td>Date de facturare (nume, adresă)</td><td>La achiziția unui pachet, dacă solicitați factură</td></tr>
-        <tr><td>Date de plată (card)</td><td>Procesate direct de Stripe/Klarna — nu ajung la noi și nu sunt stocate de noi</td></tr>
-        <tr><td>Informații relevante pentru tratament (ex. contraindicații)</td><td>Opțional, la consultație, doar dacă le furnizați voluntar</td></tr>
+        <tr><td data-label="Categorie de date">Nume și prenume</td><td data-label="Când o colectăm">La programare sau achiziția unui pachet</td></tr>
+        <tr><td data-label="Categorie de date">Număr de telefon</td><td data-label="Când o colectăm">La programare (WhatsApp/telefon)</td></tr>
+        <tr><td data-label="Categorie de date">Adresă de e-mail</td><td data-label="Când o colectăm">La achiziția online a unui pachet, pentru confirmare și factură</td></tr>
+        <tr><td data-label="Categorie de date">Date de facturare (nume, adresă)</td><td data-label="Când o colectăm">La achiziția unui pachet, dacă solicitați factură</td></tr>
+        <tr><td data-label="Categorie de date">Date de plată (card)</td><td data-label="Când o colectăm">Procesate direct de Stripe/Klarna — nu ajung la noi și nu sunt stocate de noi</td></tr>
+        <tr><td data-label="Categorie de date">Informații relevante pentru tratament (ex. contraindicații)</td><td data-label="Când o colectăm">Opțional, la consultație, doar dacă le furnizați voluntar</td></tr>
       </tbody>
     </table>
 
@@ -176,6 +192,10 @@
       <a href="/confidentialitate/">Confidențialitate</a>
       <a href="/politica-anulare-retur/">Anulare și Retur</a>
     </div>
+  </div>
+  <div class="wrap-wide footer-bottom">
+    <span>© 2026 XAIVISION SRL · CUI 46063856 · Nr. Reg. Comerț: J2022002373128</span>
+    <span><a href="https://anpc.ro" target="_blank" rel="noopener">ANPC</a> · <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">SOL</a></span>
   </div>
 </footer>
 
