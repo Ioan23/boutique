@@ -136,8 +136,19 @@
   .lines a{color:#fff}
 
   footer{background:var(--ink); color:#b8b3b0; padding:34px 0; font-size:.85rem}
-  footer .wrap{display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px}
-  footer strong{color:#fff; letter-spacing:.08em; text-transform:uppercase; font-size:.8rem}
+  footer .wrap{display:flex; flex-wrap:wrap; justify-content:space-between; gap:28px; align-items:flex-start}
+  footer strong{color:#fff; letter-spacing:.08em; text-transform:uppercase; font-size:.8rem; display:block; margin-bottom:.5em}
+  footer .footer-links, footer .legal-links{display:flex; flex-direction:column; gap:.45em}
+  footer .footer-links a, footer .legal-links a{color:#b8b3b0; text-decoration:none; font-size:.85rem}
+  footer .footer-links a:hover, footer .legal-links a:hover{color:#fff}
+  .footer-bottom{margin-top:26px; padding-top:20px; border-top:1px solid rgba(255,255,255,.12); display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px 24px; font-size:.78rem; color:#8a8683}
+  .footer-bottom a{color:#8a8683; text-decoration:none}
+  .footer-bottom a:hover{color:#fff}
+
+  /* ---- Pachete promo ---- */
+  .packages-promo{background:var(--blush)}
+  .packages-promo h2{max-width:20ch; margin:.3em 0 .5em}
+  .packages-promo .lead{margin-bottom:0}
 
   /* ---- Reveal on scroll ---- */
   .reveal{opacity:0; transform:translateY(18px); transition:opacity .6s ease, transform .6s ease}
@@ -294,6 +305,18 @@
   </div>
 </section>
 
+<!-- PACHETE -->
+<section class="packages-promo" aria-label="Pachete">
+  <div class="wrap">
+    <div class="eyebrow reveal">Pachete</div>
+    <h2 class="reveal">Cu cât cumperi mai multe ședințe, cu atât plătești mai puțin pe minut.</h2>
+    <p class="lead reveal">Reduceri de până la 20% la achiziția mai multor ședințe deodată — plătibile online, cu cardul sau în rate fără dobândă, prin Klarna.</p>
+    <div class="hero-cta reveal" style="margin-top:1.8rem">
+      <a class="btn btn-primary" href="/pachete/">Vezi pachetele</a>
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT -->
 <section class="contact" id="programare">
   <div class="wrap">
@@ -315,7 +338,7 @@
 </section>
 
 <section class="location-block" id="locatie">
-  <div class="wrap-wide">
+  <div class="wrap">
     <div class="location-grid">
 
       <div class="location-info">
@@ -367,10 +390,24 @@
 
 <footer>
   <div class="wrap">
-    <strong>Anastasia Popescu Boutique</strong>
-    <span>Epilare prin electroliză &amp; make-up · Doar pe bază de programare</span>
-    <a href="/blog/" style="color:#fff">Blog →</a>
-    <a href="/intrebari-comunitate/" style="color:#fff">Întrebări →</a>
+    <div>
+      <strong>Anastasia Popescu Boutique</strong>
+      <span>Epilare prin electroliză &amp; make-up · Doar pe bază de programare</span>
+    </div>
+    <div class="footer-links">
+      <a href="/blog/">Blog →</a>
+      <a href="/pachete/">Pachete →</a>
+      <a href="/intrebari-comunitate/">Întrebări →</a>
+    </div>
+    <div class="legal-links">
+      <a href="/termeni-si-conditii/">Termeni și Condiții</a>
+      <a href="/confidentialitate/">Confidențialitate</a>
+      <a href="/politica-anulare-retur/">Anulare și Retur</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 XAIVISION SRL · CUI 46063856 · Nr. Reg. Comerț: J2022002373128</span>
+    <span class="footer-anpc"><a href="https://anpc.ro" target="_blank" rel="noopener">ANPC</a> · <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">SOL</a></span>
   </div>
 </footer>
 
